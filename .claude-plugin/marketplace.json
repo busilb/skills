@@ -1,0 +1,21 @@
+{
+  "name": "busilb-agent-skills",
+  "owner": {
+    "name": "busilb"
+  },
+  "metadata": {
+    "description": "busilb's personal collection of reusable Agent Skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "visual-design-skills",
+      "description": "Visual illustration, technical diagramming, and knowledge infographic skills (engineering blueprint sketches & sketchnote knowledge cards)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/engineering-line-drawing"
+      ]
+    }
+  ]
+}
