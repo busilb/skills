@@ -15,11 +15,17 @@ skills/
 ├── .agents/
 │   └── skills.json             # Antigravity Skill 声明清单
 ├── skills/                     # 扁平化 Skill 目录（每个子目录为一个独立 Skill）
-│   └── engineering-line-drawing/
+│   ├── engineering-line-drawing/
+│   │   ├── SKILL.md
+│   │   └── references/
+│   │       ├── prompt-templates.md
+│   │       └── sketchnote-yellow-templates.md
+│   └── skill-optimizer/
 │       ├── SKILL.md
+│       ├── README.md
+│       ├── LICENSE             # CC BY-NC-SA 4.0（同步自 chujianyun/skills）
+│       ├── assets/
 │       └── references/
-│           ├── prompt-templates.md
-│           └── sketchnote-yellow-templates.md
 ├── spec/
 │   └── agent-skills-spec.md    # Skill 编写与目录规范说明
 ├── template/
@@ -34,9 +40,10 @@ skills/
 
 ## 已收录 Skills
 
-| Skill | 分类 | 简介 | 入口 |
-| :--- | :--- | :--- | :--- |
-| **`engineering-line-drawing`** | Visual & Design | 16:9 纯白背景技术与知识配图生成，内置双风格预设：① `engineering`（苹果/特斯拉设计手稿风、精细工程图纸线条 + 淡蓝/淡绿/淡橙高透明水彩点缀）；② `sketchnote-yellow`（极简黑白简笔画 + 暖黄高亮知识卡片风）。 | [SKILL.md](./skills/engineering-line-drawing/SKILL.md) |
+| Skill | 分类 | 简介 | 来源 / 协议 | 入口 |
+| :--- | :--- | :--- | :--- | :--- |
+| **`engineering-line-drawing`** | Visual & Design | 16:9 纯白背景技术与知识配图生成，内置双风格按需加载预设：① `engineering`（苹果/特斯拉设计手稿风、精细工程图纸线条 + 淡蓝/淡绿/淡橙高透明水彩点缀）；② `sketchnote-yellow`（极简黑白简笔画 + 暖黄高亮知识卡片风）。 | Original (MIT) | [SKILL.md](./skills/engineering-line-drawing/SKILL.md) |
+| **`skill-optimizer`** | Skill Engineering | 审查和优化已有 Skill，覆盖触发精度、指令必要性、按需加载、授权边界、设计模式评审与验证收尾。 | Synced from [chujianyun/skills](https://github.com/chujianyun/skills/tree/main/skills/skill-optimizer) (CC BY-NC-SA 4.0) | [SKILL.md](./skills/skill-optimizer/SKILL.md) |
 
 ---
 
@@ -75,6 +82,7 @@ cd skills
 ```bash
 /plugin marketplace add busilb/skills
 /plugin install visual-design-skills@busilb-agent-skills
+/plugin install skill-engineering-skills@busilb-agent-skills
 ```
 
 或同步到本机 `~/.claude/skills/`：
@@ -99,11 +107,13 @@ cd skills
    cp template/SKILL.md skills/<your-skill-name>/SKILL.md
    ```
 2. 按照 [spec/agent-skills-spec.md](./spec/agent-skills-spec.md) 完善 `SKILL.md` 及可选的 `references/`、`scripts/`、`assets/`。
-3. 在 `.claude-plugin/marketplace.json` 的对应 plugin 分组中注册 `./skills/<your-skill-name>`。
-4. 更新本 `README.md` 的「已收录 Skills」表格，提交并推送至 GitHub。
+3. 可使用仓库内置的 `skill-optimizer` 审查触发边界、按需加载与异常处理。
+4. 在 `.claude-plugin/marketplace.json` 的对应 plugin 分组中注册 `./skills/<your-skill-name>`。
+5. 更新本 `README.md` 的「已收录 Skills」表格，提交并推送至 GitHub。
 
 ---
 
 ## License
 
-[MIT](./LICENSE) © busilb
+- 本仓库原创内容采用 [MIT License](./LICENSE) © busilb。
+- 第三方引入的 Skill 遵循其目录内附带的独立协议（例如 `skills/skill-optimizer` 遵循上游 `chujianyun/skills` 的 [CC BY-NC-SA 4.0](./skills/skill-optimizer/LICENSE) 协议）。

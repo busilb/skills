@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "busilb's personal collection of reusable Agent Skills",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -15,6 +15,15 @@
       "strict": false,
       "skills": [
         "./skills/engineering-line-drawing"
+      ]
+    },
+    {
+      "name": "skill-engineering-skills",
+      "description": "Meta-skills for auditing, refactoring, and optimizing Agent Skills",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skill-optimizer"
       ]
     }
   ]

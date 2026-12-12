@@ -1,12 +1,31 @@
-# Prompt Templates & Layout Presets — Style B: `sketchnote-yellow` (Nano Banana 3)
+# Style B Reference: `sketchnote-yellow` (黑白简笔画 + 暖黄高亮信息图风)
 
-Use these templates when generating **Style B (`sketchnote-yellow`)**: minimalist flat 2D black-and-white hand-drawn doodle + single warm mustard yellow (`#F5C857`) highlight knowledge card / infographic. Replace bracketed `[...]` placeholders with the user's structured content.
+## Contents
+1. [Style Specification](#1-style-specification)
+2. [Master Prompt Template (English Core — Default for Generation)](#2-master-prompt-template-english-core--default-for-generation)
+3. [Chinese Prompt Template (中文直出模板)](#3-chinese-prompt-template-中文直出模板)
+4. [Layout Presets](#4-layout-presets)
+5. [Character & Metaphor Prop Vocabulary](#5-character--metaphor-prop-vocabulary)
+6. [Optional Single-Accent Color Swaps](#6-optional-single-accent-color-swaps)
 
 ---
 
-## 1. Master Prompt Template (English Core for Highest Fidelity)
+## 1. Style Specification
 
-> Tip: Write structural and styling instructions in crisp English while quoting exact target-language text (Chinese or English) inside quotes for accurate, typo-free lettering.
+| Dimension | Requirement |
+| :--- | :--- |
+| **Canvas & Aspect Ratio** | Strictly **16:9** widescreen; pure solid white (`#FFFFFF`), flat 2D, generous breathing room |
+| **Line & Character Style** | Smooth, uniform-width rounded pure-black monoline ink (`#111111`) hand-drawn doodle style; minimalist B&W characters (solid fluffy black hair, white face, dot eyes & friendly expressions) + concrete metaphorical props |
+| **Color System** | Strictly **3-color palette ONLY**: Pure White (`#FFFFFF`) + Pure Black (`#111111`) + ONE accent color — **Warm Mustard/Amber Yellow (`#F5C857`)** *(swappable only if explicitly requested)* |
+| **Highlight Semantics** | Use `#F5C857` exclusively for: (1) bottom takeaway formula banner, (2) central transition arrow & dashed flow arrows, (3) feature pill tags, and (4) tiny focal highlights (pen tip, chart highlight, star, heart, short radiating dashes) |
+| **Typography & Layout** | Classic **Top–Middle–Bottom 3-tier storytelling**: ultra-bold centered rounded black title + concise subtitle → left/right narrative contrast linked by a thick yellow arrow → full-width warm-yellow rounded bottom banner with glowing white star + bold takeaway formula (`A = B × C`) |
+| **Avoid** | Any fourth color, gray shading, 3D effects, drop shadows, gradients, paper textures, or outer presentation/video UI borders |
+
+---
+
+## 2. Master Prompt Template (English Core — Default for Generation)
+
+> Use this template by default when invoking an image generator; quote exact target-language text (Chinese or English) inside double quotes for crisp lettering.
 
 ```text
 Create a 16:9 widescreen flat 2D editorial sketchnote infographic illustration in a minimalist black-and-white hand-drawn doodle style with a single warm mustard yellow accent color (#F5C857), reminiscent of clean Notion illustrations and viral knowledge cards.
@@ -58,9 +77,9 @@ Strict Negative Constraints:
 
 ---
 
-## 2. Chinese Prompt Template (中文直出模板)
+## 3. Chinese Prompt Template (中文直出模板)
 
-Use when the user asks to view or copy a pure Chinese prompt for Nano Banana 3:
+> Use when the user asks for a copyable Chinese prompt for Nano Banana 3.
 
 ```text
 使用 nanobanana 3 生成一张 16:9 宽屏扁平 2D 知识卡片信息图，风格为「极简黑白简笔画 + 单一暖黄高亮」（类似 Notion 极简手绘与商业科普思维图解）：
@@ -95,7 +114,7 @@ Use when the user asks to view or copy a pure Chinese prompt for Nano Banana 3:
 
 ---
 
-## 3. Layout Presets for `sketchnote-yellow`
+## 4. Layout Presets
 
 ### A. Contrast & Transformation (左右对比 + 底部公式 — 默认招牌构图)
 Best for mindset shifts, methodology upgrades, "Don't do X, do Y" opinions:
@@ -117,15 +136,16 @@ Best for explaining one powerful framework or principle:
 
 ---
 
-## 4. Character & Metaphor Prop Vocabulary
+## 5. Character & Metaphor Prop Vocabulary
 
-Use concrete visual metaphors to keep scenes lively and unmistakable:
 - **Thinking / Stuck / Passive**: hand on chin, `?` mark, magnifying glass, crowded bookshelf, stacked speech bubbles, tangled thread, scrolling phone.
 - **Creating / Practicing / Active**: smiling while writing on pad or typing on laptop, lightbulb with yellow sparkle dashes, rocket/play icon, wrench & gear, pencil with yellow tip, star-rated checklist, bar chart with one yellow highlighted bar, heart/star folder.
 
-## 5. Optional Single-Accent Color Swaps
+---
 
-Default is **Warm Mustard Yellow (`#F5C857`)**. Only swap if the user explicitly requests a different brand color — always keep the strict **White + Black + 1 Accent Color** discipline:
+## 6. Optional Single-Accent Color Swaps
+
+Default is **Warm Mustard Yellow (`#F5C857`)**. Only swap if the user explicitly asks — always preserve the strict **White + Black + 1 Accent Color** palette:
 - Default Warm Yellow: `#F5C857` (insightful, energetic, friendly)
 - Soft Coral / Apricot: `#F4976C` (warm, creative, human-centric)
 - Mint Sage Green: `#7BC9A6` (growth, clarity, productivity)

@@ -1,12 +1,30 @@
-# Prompt Templates & Layout Presets — Style A: `engineering` (Nano Banana 3)
+# Style A Reference: `engineering` (工程图纸线条风)
 
-Use these templates when generating **Style A (`engineering`)**: modern Apple/Tesla industrial design sketch with fine CAD engineering lines and high-transparency pale blue/green/orange watercolor accents. Replace bracketed `[...]` placeholders with the user's structured content.
+## Contents
+1. [Style Specification](#1-style-specification)
+2. [Master Prompt Template (English Core — Default for Generation)](#2-master-prompt-template-english-core--default-for-generation)
+3. [Chinese Prompt Template (中文直出模板)](#3-chinese-prompt-template-中文直出模板)
+4. [Layout Presets](#4-layout-presets)
 
 ---
 
-## 1. Master Prompt Template (Universal — English Core for High Fidelity)
+## 1. Style Specification
 
-> Tip: For Nano Banana 3, writing the structural and aesthetic instructions in precise English while quoting the exact target-language text (Chinese or English) inside quotes produces the cleanest typography and sharpest line fidelity.
+| Dimension | Requirement |
+| :--- | :--- |
+| **Canvas & Aspect Ratio** | Strictly **16:9** widescreen; pure solid white (`#FFFFFF`), 35%–45% generous whitespace |
+| **Line Style** | Fine, precise CAD / engineering blueprint hairlines (dark charcoal `#2F353B`), delicate construction lines, dashed guides, crosshairs (`+`), dimension ticks |
+| **Title Typography** | Dark gray (`#2E3338`–`#40464E`) refined handwritten / architectural designer-notebook lettering |
+| **Step Annotations** | Engineering callout style: leader lines, precision arrows, numbered tags (`01`, `02`, `03`…), dimension brackets, minimalist technical line icons |
+| **Watercolor Accents** | High-transparency (20%–35% opacity look) watercolor washes strictly limited to **light blue (淡蓝色)**, **light green (淡绿色)**, and **light orange (淡橙色)** |
+| **Aesthetic Reference** | Modern **Apple / Tesla** industrial product design concept manuscripts — clean, professional, high-tech (清爽、专业、科技感) |
+| **Avoid** | Heavy black comic outlines, messy rough cross-hatching, neon/saturated fills, paper textures, dark or blue blueprint backgrounds |
+
+---
+
+## 2. Master Prompt Template (English Core — Default for Generation)
+
+> Use this template by default when invoking an image generator; quote exact target-language strings (Chinese or English) inside double quotes for clean lettering.
 
 ```text
 Create a 16:9 widescreen technical illustration in a modern industrial product design sketch style reminiscent of Apple and Tesla concept manuscripts.
@@ -41,9 +59,9 @@ Strict Negative Constraints:
 
 ---
 
-## 2. Chinese Prompt Template (中文直出模板)
+## 3. Chinese Prompt Template (中文直出模板)
 
-Use when the user asks to view or copy a pure Chinese prompt for Nano Banana 3:
+> Use when the user asks for a copyable Chinese prompt for Nano Banana 3.
 
 ```text
 使用 nanobanana 3 生成一张 16:9 宽屏配图，主题为“[核心主题]”：
@@ -73,10 +91,10 @@ Use when the user asks to view or copy a pure Chinese prompt for Nano Banana 3:
 
 ---
 
-## 3. Layout Presets
+## 4. Layout Presets
 
 ### A. Horizontal Step Flow (流程 / 方法论 / 指南)
-Best for 3–5 sequential steps (e.g., "AI Agent 工作流", "产品上线 4 步法"):
+Best for 3–5 sequential steps:
 - Arrange steps left-to-right along a faint horizontal engineering baseline with tick marks.
 - Alternate subtle leader-line callouts slightly above and below the axis if needed to maximize whitespace.
 - Color rhythm: `01` Pale Blue → `02` Pale Orange → `03` Pale Green → `04` Pale Blue.
