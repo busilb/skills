@@ -25,6 +25,15 @@
       "skills": [
         "./skills/skill-optimizer"
       ]
+    },
+    {
+      "name": "workplace-productivity-skills",
+      "description": "Workplace productivity onboarding and guided practice for QwenWork",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/qwenwork-learning-qa"
+      ]
     }
   ]
 }

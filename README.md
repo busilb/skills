@@ -44,6 +44,7 @@ skills/
 | :--- | :--- | :--- | :--- | :--- |
 | **`engineering-line-drawing`** | Visual & Design | 16:9 纯白背景技术与知识配图生成，内置双风格按需加载预设：① `engineering`（苹果/特斯拉设计手稿风、精细工程图纸线条 + 淡蓝/淡绿/淡橙高透明水彩点缀）；② `sketchnote-yellow`（极简黑白简笔画 + 暖黄高亮知识卡片风）。 | Original (MIT) | [SKILL.md](./skills/engineering-line-drawing/SKILL.md) |
 | **`skill-optimizer`** | Skill Engineering | 审查和优化已有 Skill，覆盖触发精度、指令必要性、按需加载、授权边界、设计模式评审与验证收尾。 | Synced from [chujianyun/skills](https://github.com/chujianyun/skills/tree/main/skills/skill-optimizer) (CC BY-NC-SA 4.0) | [SKILL.md](./skills/skill-optimizer/SKILL.md) |
+| **`qwenwork-learning-qa`** | Workplace Productivity | 千问办公新人学习与答疑。包含五关学习路线、模拟练习和官方学院公开指南导航，不执行真实业务。 | Original (MIT)，官方学院资料仅链接 | [SKILL.md](./skills/qwenwork-learning-qa/SKILL.md) |
 
 ---
 
@@ -83,6 +84,7 @@ cd skills
 /plugin marketplace add busilb/skills
 /plugin install visual-design-skills@busilb-agent-skills
 /plugin install skill-engineering-skills@busilb-agent-skills
+/plugin install workplace-productivity-skills@busilb-agent-skills
 ```
 
 或同步到本机 `~/.claude/skills/`：

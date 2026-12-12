@@ -1,0 +1,41 @@
+examples:
+  - id: first-steps
+    title:
+      zh: 新人第一课
+      en: First lesson
+    description:
+      zh: 选对入口，完成一次可验收练习。
+      en: Choose an entry point and complete a verifiable exercise.
+    prompt:
+      zh: 我第一次用千问办公。告诉我钉钉、网页和桌面端怎么选，再带我用模拟素材写一份可核对的周报草稿。不要发送。
+      en: I'm new to QwenWork. Explain how to choose between DingTalk, web, and desktop, then show me how to draft a verifiable weekly report from mock data. Do not send it.
+  - id: practice-by-role
+    title:
+      zh: 按岗位找练习
+      en: Role-based practice
+    description:
+      zh: 用模拟素材练一个真实工作场景。
+      en: Practice a workplace scenario using mock data.
+    prompt:
+      zh: 我的岗位是{{岗位}}，想练习{{工作场景}}。请给我一套用模拟素材就能做的练习，附可复制的任务说明和验收标准。
+      en: My role is {{job role}} and I want to practice {{work scenario}}. Give me an exercise with mock data, a copyable task request, and acceptance criteria.
+  - id: compare-features
+    title:
+      zh: 选对任务模式
+      en: Choose a task mode
+    description:
+      zh: 区分云端任务、远控、定时和事件触发。
+      en: Distinguish cloud tasks, remote control, schedules, and event triggers.
+    prompt:
+      zh: 我想用手机处理电脑上没上传的文件，之后可能还要定时重复。请按公开指南说说怎么选任务模式，只给建议，不创建任务。
+      en: I want to use my phone to work with a local file that has not been uploaded, and may want to repeat it on a schedule. Use the public guides to explain which mode to choose; do not create tasks.
+  - id: troubleshoot
+    title:
+      zh: 排查功能问题
+      en: Troubleshoot a feature
+    description:
+      zh: 找出最短排查顺序和验收方法。
+      en: Get a short checklist and a way to verify the result.
+    prompt:
+      zh: 我在{{使用端}}遇到{{现象或报错}}。请用公开指南给最短排查顺序，区分已确认和需要看界面的信息，并告诉我怎么验证。
+      en: On {{client type}}, I see {{symptom or error}}. Use public guides to give me a short troubleshooting sequence, distinguish confirmed facts from checks I must make, and explain how to verify the outcome.
