@@ -333,15 +333,20 @@ guard let mainWinRect = getMainWeChatWindowRect() else {
 sleepMs(300)
 
 if !currentChatOnly {
-    // 6. Search target chat via Cmd+F + paste (never press blind Return!)
+    // 6. Focus main WeChat window via explicit click on top-left search box (handles cases where
+    //    another WeChat sub-window like "微信 (窗口)" held keyboard focus), then paste chat name.
     pb.clearContents()
     pb.setString(chatName, forType: .string)
     sleepMs(100)
 
-    sendKey(53) // Esc to close stale search/popup
-    sleepMs(250)
-    sendKey(3, flags: .maskCommand) // Cmd+F
-    sleepMs(450)
+    let searchBoxPoint = CGPoint(
+        x: mainWinRect.origin.x + 150,
+        y: mainWinRect.origin.y + 32
+    )
+    clickAt(searchBoxPoint)
+    sleepMs(300)
+    sendKey(3, flags: .maskCommand) // Cmd+F fallback if sidebar was on another tab
+    sleepMs(350)
     sendKey(0, flags: .maskCommand) // Cmd+A
     sleepMs(120)
     sendKey(51) // Delete
