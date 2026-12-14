@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "busilb's personal collection of reusable Agent Skills",
-    "version": "1.4.0"
+    "version": "1.5.0"
   },
   "plugins": [
     {
@@ -28,13 +28,14 @@
     },
     {
       "name": "workplace-productivity-skills",
-      "description": "Workplace productivity and media automation skills including QwenWork onboarding, automated daily AI briefing poster generation, and WeChat Channels batch video downloading",
+      "description": "Workplace productivity and media automation skills including QwenWork onboarding, automated daily AI briefing poster generation, WeChat Channels batch downloading/analysis, and WeChat Official Account article batch downloading/analysis",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/qwenwork-learning-qa",
         "./skills/bugu-daily-report",
-        "./skills/wx-channels-batch-download"
+        "./skills/wx-channels-batch-download",
+        "./skills/wx-mp-batch-download"
       ]
     }
   ]
