@@ -1,7 +1,7 @@
 ---
 name: wx-channels-batch-download
 description: >-
-  批量下载微信视频号视频，支持批量分享链接或按博主昵称检索并拉取作品列表，配套本机 wx_video_download 环境体检与 Karing 分流切换。当用户提供多个视频号链接、按视频号博主昵称批量/增量下载视频，或切换 Karing 视频号分流时使用；不用于其他平台视频下载、普通微信消息操作或审查本技能本身。
+  批量下载微信视频号视频及分析博主发布规律：支持批量分享链接下载、按博主昵称批量/增量下载，以及按博主昵称抓取作品发布时间与标题进行结构化特征分析，配套本机 wx_video_download 体检与 Karing 分流切换。当用户提供多个视频号链接、按视频号博主昵称下载或分析发布频率与标题特征、或切换 Karing 视频号分流时使用；不用于其他平台视频下载、普通微信消息操作或审查本技能本身。
 ---
 
 # 微信视频号批量下载（wx-channels-batch-download）
@@ -39,7 +39,7 @@ python3 "<SKILL_DIR>/scripts/preflight.py" --json
   - 若 `karing.mode == "direct"`，先向用户说明需切换 Karing 专用分流并短暂重连，获确认（或已有本轮授权）后执行 `python3 "<SKILL_DIR>/scripts/preflight.py" --karing-proxy on`；
   - 提示用户在电脑微信左侧重新点开「视频号」，回复后继续。
 
-### 2. 解析目标（双入口）
+### 2. 解析目标或分析博主（三入口）
 
 #### 入口 A：批量链接
 支持聊天直接粘贴多条 `weixin.qq.com/sph/...` / `channels.weixin.qq.com/web/pages/feed?...` 链接，或传入 `.txt` / `.md` 文件。
@@ -55,13 +55,24 @@ python3 "<SKILL_DIR>/scripts/batch_download.py" --url-file /path/to/links.txt --
    ```bash
    python3 "<SKILL_DIR>/scripts/creator.py" search --keyword "<博主昵称>"
    ```
-2. 拉取并筛选作品清单（支持 `--limit`、`--since YYYY-MM-DD`、`--keyword`）：
+2. 拉取并筛选作品清单（默认自动跳过 `stickyTime > 0` 的置顶视频；如需包含置顶加 `--include-pinned`；支持 `--limit`、`--since YYYY-MM-DD`、`--keyword`）：
    ```bash
    python3 "<SKILL_DIR>/scripts/creator.py" list \
      --username "<v2_xxx@finder>" \
      --limit 20 \
      --output /tmp/wx_feeds.json
    ```
+
+#### 入口 C：博主发布频率与标题特征结构化分析（只读，不下载视频）
+输入博主昵称（精确匹配唯一账号时自动继续；存在歧义时退出码 `2` 并列出候选供确认）：
+```bash
+# 默认拉取最近 40 页（约 600 条）；需全量抓取传 --max-pages 0，可按 --since YYYY-MM-DD 限范围
+python3 "<SKILL_DIR>/scripts/creator.py" analyze \
+  --nickname "<博主昵称>" \
+  --max-pages 40 \
+  --export-csv /tmp/creator_videos.csv
+```
+自动输出：置顶清单、月度产能趋势与近期拐点、发布间隔中位数/断更、周内与小时分布、整点定时特征、核心标题字数、问句/数字/Emoji 占比、高频 `#话题`、《课程/栏目》、系列前缀、高频核心词与时长分布。若仅分析不下载，至此直接结合结构化数据向用户交付洞察报告并结束。
 
 ### 3. 执行批量下载
 

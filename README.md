@@ -46,7 +46,7 @@ skills/
 | **`skill-optimizer`** | Skill Engineering | 审查和优化已有 Skill，覆盖触发精度、指令必要性、按需加载、授权边界、设计模式评审与验证收尾。 | Synced from [chujianyun/skills](https://github.com/chujianyun/skills/tree/main/skills/skill-optimizer) (CC BY-NC-SA 4.0) | [SKILL.md](./skills/skill-optimizer/SKILL.md) |
 | **`qwenwork-learning-qa`** | Workplace Productivity | 千问办公新人学习与答疑。包含五关学习路线、模拟练习和官方学院公开指南导航，不执行真实业务。 | Original (MIT)，官方学院资料仅链接 | [SKILL.md](./skills/qwenwork-learning-qa/SKILL.md) |
 | **`bugu-daily-report`** | Workplace Productivity | 通过 `dws` 拉取钉钉群每日「布谷AI早报」，混合引擎渲染 `1080×1920` 超清暖纸杂志风中文海报（原生矢量字 100% 零错字），经确认后通过 macOS 桌面微信（Vision OCR 防误发核验）发送至目标群。 | Original (MIT) | [SKILL.md](./skills/bugu-daily-report/SKILL.md) |
-| **`wx-channels-batch-download`** | Workplace Productivity | 通过本机 `wx_video_download` 本地 API 批量下载微信视频号视频，支持批量分享链接或按博主昵称检索拉取作品列表，配套环境体检、Karing 分流联动与断点续传清单。 | Original (MIT) | [SKILL.md](./skills/wx-channels-batch-download/SKILL.md) |
+| **`wx-channels-batch-download`** | Workplace Productivity | 通过本机 `wx_video_download` 本地 API 批量下载微信视频号视频及分析博主发布特征，支持批量分享链接下载、按博主昵称跳过置顶批量/增量下载、博主发布频率与标题结构化特征分析（支持 Markdown/JSON/CSV 导出），配套环境体检与 Karing 分流联动。 | Original (MIT) | [SKILL.md](./skills/wx-channels-batch-download/SKILL.md) |
 
 ---
 

@@ -34,7 +34,7 @@
 | `/api/scraper/fetch` | POST | 提交分享链接抓取 `{"url": "...", "force_refresh": false}`，返回 `data.id` |
 | `/api/scraper/job?id=<id>` | GET | 轮询抓取结果；视频对象位于 `data.output.result.data.object` |
 | `/api/channels/contact/search?keyword=...` | GET | 按昵称搜索博主，返回 `data.data.infoList[].contact.username` |
-| `/api/channels/contact/feed/list?username=...&next_marker=...` | GET | 拉取博主视频列表（`data.data.object[]`），翻页看 `continueFlag` 与 `lastBuffer` |
+| `/api/channels/contact/feed/list?username=...&next_marker=...` | GET | 拉取博主视频列表（`data.data.object[]`），翻页看 `continueFlag` 与 `lastBuffer`；置顶视频带正整数 `stickyTime` 字段并排在最前，其余普通视频严格按 `createtime` 倒序 |
 | `/api/v1/download_task/create` | POST | 创建下载任务：`content` 传视频 `object`，`build_from_fetch: true`、`download_dir`、`config.spec`（省略=默认，`"original"`=原画）、`config.existing_action`（`skip`/`duplicate`/`overwrite`） |
 | `/api/v1/download_task/detail?id=<id>` | GET | 查询任务状态：`5`=完成、`6`=失败、`7`=取消 |
 
