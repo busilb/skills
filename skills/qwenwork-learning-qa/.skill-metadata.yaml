@@ -4,11 +4,11 @@ examples:
       zh: 新人第一课
       en: First lesson
     description:
-      zh: 选对入口，完成一次可验收练习。
-      en: Choose an entry point and complete a verifiable exercise.
+      zh: 先猜再练，用模拟记录写一份可核对的草稿。
+      en: Make a prediction, then draft a report you can check against mock records.
     prompt:
-      zh: 我第一次用千问办公。告诉我钉钉、网页和桌面端怎么选，再带我用模拟素材写一份可核对的周报草稿。不要发送。
-      en: I'm new to QwenWork. Explain how to choose between DingTalk, web, and desktop, then show me how to draft a verifiable weekly report from mock data. Do not send it.
+      zh: 我第一次用千问办公。用模拟记录带我练周报草稿，先问我哪些进展已经完成、哪些待验证，等我回答再点评，然后换成项目交接让我再练一次。不要发送。
+      en: I'm new to QwenWork. Use mock records to coach me through a weekly report draft. First ask what is complete and what still needs checking, wait for my answer before giving feedback, then let me try a project handoff. Do not send anything.
   - id: practice-by-role
     title:
       zh: 按岗位找练习
@@ -17,8 +17,8 @@ examples:
       zh: 用模拟素材练一个真实工作场景。
       en: Practice a workplace scenario using mock data.
     prompt:
-      zh: 我的岗位是{{岗位}}，想练习{{工作场景}}。请给我一套用模拟素材就能做的练习，附可复制的任务说明和验收标准。
-      en: My role is {{job role}} and I want to practice {{work scenario}}. Give me an exercise with mock data, a copyable task request, and acceptance criteria.
+      zh: 我的岗位是{{岗位}}，想练习{{工作场景}}。用模拟素材带我练，再准备一份不含答案的同伴盲测题单，供我自行分享。不要代发。
+      en: My role is {{job role}} and I want to practice {{work scenario}}. Coach me using mock materials, then prepare a blind-test brief without answers for me to share with a peer. Do not send it for me.
   - id: compare-features
     title:
       zh: 选对任务模式
@@ -27,8 +27,8 @@ examples:
       zh: 区分云端任务、远控、定时和事件触发。
       en: Distinguish cloud tasks, remote control, schedules, and event triggers.
     prompt:
-      zh: 我想用手机处理电脑上没上传的文件，之后可能还要定时重复。请按公开指南说说怎么选任务模式，只给建议，不创建任务。
-      en: I want to use my phone to work with a local file that has not been uploaded, and may want to repeat it on a schedule. Use the public guides to explain which mode to choose; do not create tasks.
+      zh: 我想用手机处理电脑上没上传的文件，之后可能还要定时重复。请区分新版公告、公开实操指南和我需要自查的组织权限，标出未核实项，只给建议，不创建任务。
+      en: I want to use my phone to work with a local file that has not been uploaded and may want to repeat it on a schedule. Distinguish release announcements, public how-to guides, and organization permissions I need to check. Label unverified points and do not create tasks.
   - id: troubleshoot
     title:
       zh: 排查功能问题
