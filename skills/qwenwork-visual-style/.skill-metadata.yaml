@@ -1,0 +1,37 @@
+examples:
+  - id: speaker-card
+    title:
+      zh: 重排讲者名片
+      en: Restyle a speaker card
+    description:
+      zh: 按白底、黑字和亮绿点缀的风格制作投屏名片
+      en: Create a light speaker card with precise text and restrained green accents
+    prompt:
+      zh: |-
+        将附件里的讲者名片改成千问办公风格的 16:9 PNG。保留真实姓名、主要经历、原头像和二维码；用一行副标题说明本场分享能带走什么。请核对二维码来自原图，不要重画。
+      en: |-
+        Restyle the attached speaker card as a 16:9 QwenWork-inspired PNG. Preserve the name, main credential, portrait, and QR bitmap. Add a short subtitle describing what attendees will learn, and verify that the QR was not redrawn.
+  - id: slide-type
+    title:
+      zh: 设计一页可编辑实战 PPT
+      en: Design an editable workshop slide
+    description:
+      zh: 用浅色对比版式突出一个业务判断
+      en: Use a light comparison layout to emphasize one business decision
+    prompt:
+      zh: |-
+        用千问办公视觉风格做一页可编辑 PPTX，主题是「先查差异，再改图」。并排展示虚构的活动表 79 元和待发海报 69 元，在浅绿提示区写「由负责人确认最终口径」。保留可编辑的原生文本和形状。
+      en: |-
+        Make an editable, QwenWork-inspired PPTX slide titled “Check discrepancies before editing.” Compare a fictional 79-yuan promotion sheet with a 69-yuan poster. Show “The owner confirms the final price” in a quiet green panel. Use editable native text and shapes.
+  - id: prompt-only
+    title:
+      zh: 生成流程图提示词
+      en: Draft an image prompt for a process diagram
+    description:
+      zh: 只输出可复制提示词，不生成图片
+      en: Return a ready-to-copy prompt without rendering an image
+    prompt:
+      zh: |-
+        为「提交材料 → 核对差异 → 人工确认」写一份千问办公风格的 16:9 中文绘图提示词。只给提示词，不调用图片生成。
+      en: |-
+        Write a copyable 16:9 QwenWork-inspired image prompt for “Submit materials → Check differences → Confirm manually.” Return the prompt only; do not generate an image.

@@ -43,6 +43,7 @@ skills/
 | Skill | 分类 | 简介 | 来源 / 协议 | 入口 |
 | :--- | :--- | :--- | :--- | :--- |
 | **`engineering-line-drawing`** | Visual & Design | 16:9 纯白背景技术与知识配图生成，内置双风格按需加载预设：① `engineering`（苹果/特斯拉设计手稿风、精细工程图纸线条 + 淡蓝/淡绿/淡橙高透明水彩点缀）；② `sketchnote-yellow`（极简黑白简笔画 + 暖黄高亮知识卡片风）。 | Original (MIT) | [SKILL.md](./skills/engineering-line-drawing/SKILL.md) |
+| **`qwenwork-visual-style`** | Visual & Design | 千问办公启发的独立浅色风格：白底、深色大字、克制亮绿，适用于 PPT、讲者名片、流程图和网页样稿，含中英提示词模板与交付检查。 | Original (MIT)，非官方品牌规范 | [SKILL.md](./skills/qwenwork-visual-style/SKILL.md) |
 | **`skill-optimizer`** | Skill Engineering | 审查和优化已有 Skill，覆盖触发精度、指令必要性、按需加载、授权边界、设计模式评审与验证收尾。 | Synced from [chujianyun/skills](https://github.com/chujianyun/skills/tree/main/skills/skill-optimizer) (CC BY-NC-SA 4.0) | [SKILL.md](./skills/skill-optimizer/SKILL.md) |
 | **`qwenwork-learning-qa`** | Workplace Productivity | 千问办公新人学习与答疑。包含五关学习路线、模拟练习和官方学院公开指南导航，不执行真实业务。 | Original (MIT)，官方学院资料仅链接 | [SKILL.md](./skills/qwenwork-learning-qa/SKILL.md) |
 | **`bugu-daily-report`** | Workplace Productivity | 通过 `dws` 拉取钉钉群每日「布谷AI早报」，混合引擎渲染 `1080×1920` 超清暖纸杂志风中文海报（原生矢量字 100% 零错字），经确认后通过 macOS 桌面微信（Vision OCR 防误发核验）发送至目标群。 | Original (MIT) | [SKILL.md](./skills/bugu-daily-report/SKILL.md) |

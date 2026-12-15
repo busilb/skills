@@ -10,11 +10,12 @@
   "plugins": [
     {
       "name": "visual-design-skills",
-      "description": "Visual illustration, technical diagramming, and knowledge infographic skills (engineering blueprint sketches & sketchnote knowledge cards)",
+      "description": "Visual design skills for engineering sketches, sketchnote cards, and QwenWork-inspired workplace presentations",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/engineering-line-drawing"
+        "./skills/engineering-line-drawing",
+        "./skills/qwenwork-visual-style"
       ]
     },
     {
