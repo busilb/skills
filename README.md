@@ -49,6 +49,7 @@ skills/
 | **`bugu-daily-report`** | Workplace Productivity | 通过 `dws` 拉取钉钉群每日「布谷AI早报」，混合引擎渲染 `1080×1920` 超清暖纸杂志风中文海报（原生矢量字 100% 零错字），经确认后通过 macOS 桌面微信（Vision OCR 防误发核验）发送至目标群。 | Original (MIT) | [SKILL.md](./skills/bugu-daily-report/SKILL.md) |
 | **`wx-channels-batch-download`** | Workplace Productivity | 通过本机 `wx_video_download` 本地 API 批量下载微信视频号视频及分析博主发布特征，支持批量分享链接下载、按博主昵称跳过置顶批量/增量下载、博主发布频率与标题结构化特征分析（支持 Markdown/JSON/CSV 导出），配套环境体检与 Karing 分流联动。 | Original (MIT) | [SKILL.md](./skills/wx-channels-batch-download/SKILL.md) |
 | **`wx-mp-batch-download`** | Workplace Productivity | 基于本机 [jiantiankeji/WeChatDown](https://github.com/jiantiankeji/WeChatDown) 批量获取、归档并分析微信公众号文章，内置 macOS 微信 4.x 尾部优先凭据验活与 `__biz` 缓存、支持批量文章/公众号历史下载（Markdown/HTML/TXT/PDF/RAG 打包）及发布频率与标题结构化分析（Markdown/JSON/CSV）。 | Original (MIT) | [SKILL.md](./skills/wx-mp-batch-download/SKILL.md) |
+| **`wx-moments-export`** | Workplace Productivity | 基于本机 [zhuobichen/weflow-cli](https://github.com/zhuobichen/weflow-cli) 只读导出并零 Token 结构化分析微信朋友圈，支持按好友备注/昵称/wxid 导出归档（HTML/MD/CSV/JSON 及媒体）与发布频率、时段、私域转化文案、互动特征分析（兼容离线 JSON 导入）。 | Original (MIT) | [SKILL.md](./skills/wx-moments-export/SKILL.md) |
 
 ---
 
