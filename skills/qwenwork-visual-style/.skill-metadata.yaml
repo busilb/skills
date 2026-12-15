@@ -23,6 +23,18 @@ examples:
         用千问办公视觉风格做一页可编辑 PPTX，主题是「先查差异，再改图」。并排展示虚构的活动表 79 元和待发海报 69 元，在浅绿提示区写「由负责人确认最终口径」。保留可编辑的原生文本和形状。
       en: |-
         Make an editable, QwenWork-inspired PPTX slide titled “Check discrepancies before editing.” Compare a fictional 79-yuan promotion sheet with a 69-yuan poster. Show “The owner confirms the final price” in a quiet green panel. Use editable native text and shapes.
+  - id: case-study-evidence
+    title:
+      zh: 制作 Before／After 案例证据页
+      en: Design a Before/After case study slide
+    description:
+      zh: 左侧讲业务变化，右侧用来源明确的素材作证
+      en: Pair a business walkthrough with sourced visual evidence
+    prompt:
+      zh: |-
+        把附件里的案例材料和脱敏截图整理成一页千问办公风格的 16:9 可编辑 PPTX。左栏写原来的问题、三项做法和结果，右栏放 Before／After 对照。只写能核对的效果；缺少可比数据时，不估算提效数字。
+      en: |-
+        Use the attached case notes and redacted screenshots to design a 16:9 editable QwenWork-inspired slide. Put the baseline, three changes, and one supported outcome on the left and stacked Before/After evidence on the right. Do not estimate gains without comparable data.
   - id: prompt-only
     title:
       zh: 生成流程图提示词
