@@ -29,11 +29,12 @@
     },
     {
       "name": "workplace-productivity-skills",
-      "description": "Workplace productivity and WeChat content intelligence skills (QwenWork onboarding, daily AI briefing poster, WeChat Channels/Official Account/Moments batch export and analysis)",
+      "description": "Workplace productivity and WeChat content intelligence skills (QwenWork onboarding, customer success stories, daily AI briefing poster, WeChat Channels/Official Account/Moments batch export and analysis)",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/qwenwork-learning-qa",
+        "./skills/customer-success-story",
         "./skills/bugu-daily-report",
         "./skills/wx-channels-batch-download",
         "./skills/wx-mp-batch-download",

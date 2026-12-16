@@ -1,0 +1,49 @@
+examples:
+  - id: write-from-notes
+    title:
+      zh: 从访谈写成故事
+      en: Turn Notes into a Story
+    description:
+      zh: 从已有的访谈和项目素材提炼一条可核验的客户故事。
+      en: Write one evidence-led customer story from interviews and project notes.
+    prompt:
+      zh: |-
+        根据 {{客户访谈与项目素材}} 写一篇客户成功故事，用具体任务开场，写清旧流程、关键转折和最能证明变化的结果。只用已有证据，待核项另列。
+      en: |-
+        Write a customer success story from {{customer interviews and project notes}}. Open with a concrete task and show the old workflow, turning point, and best-supported result. Use only available evidence and list open checks separately.
+  - id: rewrite-feature-list
+    title:
+      zh: 把功能清单改成故事
+      en: Rewrite a Feature List as a Story
+    description:
+      zh: 把以产品为主的文案改成以客户变化为主的案例。
+      en: Reframe product-led copy around what changed for the customer.
+    prompt:
+      zh: |-
+        把 {{现有产品型案例稿}} 改写成客户故事。选一条最强主线，说明原来为什么卡住、客户后来怎么做、结果有什么业务意义。不要新增事实或客户引语。
+      en: |-
+        Rewrite {{existing product-focused case draft}} as a customer story. Choose the strongest narrative and explain what blocked the old workflow, what the customer changed, and why the result mattered. Do not add facts or quotations.
+  - id: review-evidence
+    title:
+      zh: 审稿并核对证据
+      en: Review the Draft and Evidence
+    description:
+      zh: 检查数据口径、故事结构和对外发布风险，不重写全文。
+      en: Check metric comparability, narrative, and publication risks without rewriting.
+    prompt:
+      zh: |-
+        只审不改：检查 {{案例初稿及证据}}，按「原文说法｜问题与依据｜建议改法」列出最影响可信度的地方，标明哪些数字或证言不能直接对外使用。
+      en: |-
+        Review without rewriting {{case draft and supporting evidence}}. For the most important credibility issues, give the original claim, the problem and evidence, and the suggested change. Flag figures or quotes not ready for external use.
+  - id: prepare-interview
+    title:
+      zh: 生成客户访谈提纲
+      en: Prepare a Customer Interview
+    description:
+      zh: 围绕已有线索追问旧流程、关键动作、成效和授权。
+      en: Build on existing leads to ask about workflow, decisions, outcomes, and consent.
+    prompt:
+      zh: |-
+        根据 {{已有客户线索}}，拟一份客户成功案例访谈提纲。只追问尚缺的关键事实、可核对的证据和可对外使用的范围，不要先编成稿。
+      en: |-
+        Prepare a customer case study interview outline from {{known customer leads}}. Ask only about missing facts, verifiable evidence, and what can be shared externally. Do not draft the story yet.
