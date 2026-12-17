@@ -5,17 +5,18 @@
   },
   "metadata": {
     "description": "busilb's personal collection of reusable Agent Skills",
-    "version": "1.6.0"
+    "version": "1.7.0"
   },
   "plugins": [
     {
       "name": "visual-design-skills",
-      "description": "Visual design skills for engineering sketches, sketchnote cards, and QwenWork-inspired workplace presentations",
+      "description": "Visual design skills for engineering sketches, sketchnote cards, QwenWork-inspired workplace presentations, and Qingfeng e-commerce management-consulting slides",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/engineering-line-drawing",
-        "./skills/qwenwork-visual-style"
+        "./skills/qwenwork-visual-style",
+        "./skills/qingfeng-consulting-slides"
       ]
     },
     {

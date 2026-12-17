@@ -44,6 +44,7 @@ skills/
 | :--- | :--- | :--- | :--- | :--- |
 | **`engineering-line-drawing`** | Visual & Design | 16:9 纯白背景技术与知识配图生成，内置双风格按需加载预设：① `engineering`（苹果/特斯拉设计手稿风、精细工程图纸线条 + 淡蓝/淡绿/淡橙高透明水彩点缀）；② `sketchnote-yellow`（极简黑白简笔画 + 暖黄高亮知识卡片风）。 | Original (MIT) | [SKILL.md](./skills/engineering-line-drawing/SKILL.md) |
 | **`qwenwork-visual-style`** | Visual & Design | 千问办公启发的独立浅色风格：白底、深色大字、克制亮绿，适用于 PPT、讲者名片、流程图和网页样稿，含 Before／After 案例证据页、中英提示词模板与交付检查。 | Original (MIT)，非官方品牌规范 | [SKILL.md](./skills/qwenwork-visual-style/SKILL.md) |
+| **`qingfeng-consulting-slides`** | Visual & Design | 青锋咨询电商管理咨询 16:9 PPT 与知识晶体思维模型风格（深海炭蓝 `#1B365D` + 克制锋芒橙 `#E85D04` + 浅雾灰 `#F7F8FA`），内置 BEST 关键元素路由（1/2/3+ 元素 → 6 类结构 → 10 种几何图形）、2–4 字神标签规范，并支持 4K HTML+SVG 锐利渲染与少字版 Nano Banana 3 生图双轨。 | Original (MIT) | [SKILL.md](./skills/qingfeng-consulting-slides/SKILL.md) |
 | **`skill-optimizer`** | Skill Engineering | 审查和优化已有 Skill，覆盖触发精度、指令必要性、按需加载、授权边界、设计模式评审与验证收尾。 | Synced from [chujianyun/skills](https://github.com/chujianyun/skills/tree/main/skills/skill-optimizer) (CC BY-NC-SA 4.0) | [SKILL.md](./skills/skill-optimizer/SKILL.md) |
 | **`qwenwork-learning-qa`** | Workplace Productivity | 千问办公新人学习与答疑。包含五关学习路线、模拟练习和官方学院公开指南导航，不执行真实业务。 | Original (MIT)，官方学院资料仅链接 | [SKILL.md](./skills/qwenwork-learning-qa/SKILL.md) |
 | **`customer-success-story`** | Workplace Productivity | 撰写、改写和审查客户成功案例，串起客户的旧流程、关键转折与可核验结果；素材不足时生成访谈提纲。 | Original (MIT) | [SKILL.md](./skills/customer-success-story/SKILL.md) |
