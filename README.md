@@ -52,6 +52,7 @@ skills/
 | **`wx-channels-batch-download`** | Workplace Productivity | 通过本机 `wx_video_download` 本地 API 批量下载微信视频号视频及分析博主发布特征，支持批量分享链接下载、按博主昵称跳过置顶批量/增量下载、博主发布频率与标题结构化特征分析（支持 Markdown/JSON/CSV 导出），配套环境体检与 Karing 分流联动。 | Original (MIT) | [SKILL.md](./skills/wx-channels-batch-download/SKILL.md) |
 | **`wx-mp-batch-download`** | Workplace Productivity | 基于本机 [jiantiankeji/WeChatDown](https://github.com/jiantiankeji/WeChatDown) 批量获取、归档并分析微信公众号文章，内置 macOS 微信 4.x 尾部优先凭据验活与 `__biz` 缓存、支持批量文章/公众号历史下载（Markdown/HTML/TXT/PDF/RAG 打包）及发布频率与标题结构化分析（Markdown/JSON/CSV）。 | Original (MIT) | [SKILL.md](./skills/wx-mp-batch-download/SKILL.md) |
 | **`wx-moments-export`** | Workplace Productivity | 基于本机 [zhuobichen/weflow-cli](https://github.com/zhuobichen/weflow-cli) 只读导出并零 Token 结构化分析微信朋友圈，支持按好友备注/昵称/wxid 导出归档（HTML/MD/CSV/JSON 及媒体）与发布频率、时段、私域转化文案、互动特征分析（兼容离线 JSON 导入）。 | Original (MIT) | [SKILL.md](./skills/wx-moments-export/SKILL.md) |
+| **`dingtalk-aitable-rollup-bi`** | Workplace Productivity | 基于钉钉多维表原生能力（`formula` + `filterUp` + 预建周期骨架 + `有数据` 自动过滤）与 `dws` CLI，快速搭建「原始明细 → 整体/日/周/月四层汇总表 → 周月分析与每日战报双看板 → 钉钉 AI 自动解读群日报」标准化体系，内置本地 Python 探测与批量骨架预建脚本。 | Original (MIT) | [SKILL.md](./skills/dingtalk-aitable-rollup-bi/SKILL.md) |
 
 ---
 

@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "busilb's personal collection of reusable Agent Skills",
-    "version": "1.7.0"
+    "version": "1.8.0"
   },
   "plugins": [
     {
@@ -39,7 +39,8 @@
         "./skills/bugu-daily-report",
         "./skills/wx-channels-batch-download",
         "./skills/wx-mp-batch-download",
-        "./skills/wx-moments-export"
+        "./skills/wx-moments-export",
+        "./skills/dingtalk-aitable-rollup-bi"
       ]
     }
   ]
